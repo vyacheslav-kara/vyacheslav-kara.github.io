@@ -26,7 +26,7 @@ h1, h2 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Sego
 .top .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px clamp(32px, 6vw, 96px); align-items: center; padding-block: clamp(56px, 10vw, 150px); }
 h1 { font-size: clamp(3rem, 8.6vw, 7.4rem); font-weight: 800; letter-spacing: -.045em; line-height: .95; }
 .top p { margin: clamp(22px, 3vw, 36px) 0 0; font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.4; max-width: 30ch; color: #ccd6de; text-wrap: pretty; }
-.top .git { display: inline-block; margin-top: 24px; }
+.top .git { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 24px; }
 .mark { width: clamp(150px, 31vw, 410px); height: auto; display: block; }
 a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: .07em; }
 :focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; border-radius: 6px; }
@@ -48,7 +48,7 @@ footer { padding: 36px 0 56px; color: var(--soft); }
     <div>
       <h1>Vyacheslav Kara</h1>
       <p>I make software. My current project is a free Mac app for people with too many calls.</p>
-      <a class="git" href="https://github.com/vyacheslav-kara">GitHub</a>
+      <div class="git"><a href="https://github.com/vyacheslav-kara">GitHub</a><a href="https://buymeacoffee.com/vyacheslav.kara">Buy me a coffee</a></div>
     </div>
     <svg class="mark" viewBox="253 513 1424 905" width="1424" height="905" role="img" aria-label="VK logo"><path fill="#fff" d="M253 513h217l245 627 245-627h217L823 1418H606z"/><path fill="#ff5a3b" d="M1404 513h273l-330 401 198 504h-259l-200-511z"/></svg>
   </div>
@@ -73,6 +73,6 @@ footer { padding: 36px 0 56px; color: var(--soft); }
     </div>
   </section>
 </main>
-<footer><div class="wrap">Everything here is open source on <a href="https://github.com/vyacheslav-kara">GitHub</a>.</div></footer>
+<footer><div class="wrap">Everything here is free and open source on <a href="https://github.com/vyacheslav-kara">GitHub</a>. If it helps you, <a href="https://buymeacoffee.com/vyacheslav.kara">buy me a coffee</a>.</div></footer>
 </body>
 </html>
